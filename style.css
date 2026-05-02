@@ -1,0 +1,114 @@
+#container{
+	position:absolute;
+	width:1200px;
+	height:800px;
+	border:2px solid #000000;
+	perspective:600px;
+	overflow:hidden;
+}
+
+#world{
+	position:absolute;
+	width:inherit;
+	height:inherit;
+	transform-style:preserve-3d;
+}
+
+.square{
+	position:absolute;
+}
+
+.menu{
+	display:none;
+	position:absolute;
+	width:inherit;
+	height:inherit;
+	background-color:#C0FFFF;
+}
+
+.button{
+	position:absolute;
+	width:900px;
+	height:250px;
+	background-color:#FFF;
+	cursor:pointer;
+}
+
+.button:hover{
+	background-color:#DDD;
+}
+
+#button1{
+	top:100px;
+	left:150px;
+}
+
+#button2{
+	top:450px;
+	left:150px;
+}
+
+#button3{
+	top:450px;
+	left:150px;
+}
+
+#button4{
+	top:450px;
+	left:150px;
+	bottom: 200px;
+}
+
+p{
+	position:absolute;
+	font-size:70px;
+	top:50%;
+	left:50%;
+	margin:0px;
+	transform:translate(-50%,-50%);
+	font-family:game;
+}
+
+@font-face{
+	font-family:game;
+	src:url("Fonts/font.otf");
+}
+
+.widget{
+	position:absolute;
+	background-color:#fff;
+	opacity:0.8;
+	display: none;
+}
+
+#widget1{
+	left:0px;
+	top:0px;
+	width:400px;
+	height:100px;
+
+}
+
+#widget2{
+	right:0px;
+	top:0px;
+	width:400px;
+	height:100px;
+	
+}
+
+#widget3{
+	left:0px;
+	bottom:0px;
+	width:1200px;
+	height:100px;
+}
+
+#widget4{
+	right:0px;
+	bottom:0px;
+	width:400px;
+	height:100px;
+	
+}
+
